@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d37">
+  <meta name="description" content="A little Christmas storybook adventure made just for Yuanyuan.">
+  <title>A Little Christmas for Yuanyuan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="storybook.css">
+</head>
+<body class="day clear">
+  <div class="grain" aria-hidden="true"></div>
+  <main>
+    <section class="welcome view active" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-sky" aria-hidden="true"><span class="moon"></span><span class="sun"></span><span class="starfield"></span></div>
+      <div class="welcome-copy">
+        <p class="eyebrow"><span class="tiny-star">✦</span> A CHRISTMAS STORY FOR YOU <span class="tiny-star">✦</span></p>
+        <h1 id="welcome-title">A Little Christmas<br><em>for Yuanyuan</em></h1>
+        <p class="welcome-intro">Somewhere beyond the snowy pine trees,<br>one little cottage is waiting just for you.</p>
+        <div class="choices" aria-label="Choose the cottage weather">
+          <fieldset><legend>THE SKY</legend><div class="choice-row">
+            <button class="choice selected" data-choice="time" data-value="day" aria-pressed="true">☀️ Day</button>
+            <button class="choice" data-choice="time" data-value="night" aria-pressed="false">🌙 Night</button>
+          </div></fieldset>
+          <fieldset><legend>THE WEATHER</legend><div class="choice-row">
+            <button class="choice selected" data-choice="weather" data-value="clear" aria-pressed="true">✨ Clear</button>
+            <button class="choice" data-choice="weather" data-value="snow" aria-pressed="false">❄️ Snowy</button>
+          </div></fieldset>
+        </div>
+        <button class="primary-button" id="enter-cottage">Follow the lanterns <span>→</span></button>
+        <p class="small-note">Take your time. There are little surprises everywhere.</p>
+      </div>
+      <div class="landscape" aria-hidden="true">
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="pine pine-a">♠</div><div class="pine pine-b">♠</div><div class="pine pine-c">♠</div><div class="pine pine-d">♠</div><div class="pine pine-e">♠</div>
+        <div class="cottage cottage-outside"><div class="roof"></div><div class="house-body"><div class="door"></div><div class="window"><i></i></div><div class="wreath">✳</div></div><div class="smoke"></div></div>
+        <div class="path"></div><div class="lantern lantern-one">✦</div><div class="lantern lantern-two">✦</div><div class="snowdrift drift-a"></div><div class="snowdrift drift-b"></div><div class="chimney-spark">✧</div>
+      </div>
+      <div class="snow-layer" aria-hidden="true"></div>
+    </section>
+
+    <section class="cottage-view view" id="cottage" aria-labelledby="cottage-title" aria-hidden="true">
+      <header class="room-header">
+        <button class="text-button" id="back-outside">← Outside</button>
+        <div class="room-title"><span class="eyebrow">A LITTLE PLACE OF WONDER</span><h2 id="cottage-title">Welcome in, Yuanyuan</h2></div>
+        <button class="sound-button" id="motion-toggle" aria-pressed="false" title="Turn animations off">✦ <span>Pause sparkle</span></button>
+      </header>
+      <div class="room-scene" id="room-scene">
+        <div class="room-wall"></div><div class="wall-garland">✦　❋　✦　❋　✦</div>
+        <div class="wall-art art-one" aria-hidden="true"><span>❋</span><small>HOME<br>FOR<br>CHRISTMAS</small></div>
+        <div class="stockings" aria-hidden="true"><i>♥</i><i>✦</i></div>
+        <div class="book-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="sleeping-cat" aria-hidden="true"><span>◡</span><i>z</i><b>z</b></div>
+        <div class="candle" aria-hidden="true"><span>♨</span></div>
+        <button class="window-hotspot hotspot" data-modal="window" aria-label="Look through the window"><span class="window-frame"><span class="window-sky"></span><span class="window-mullion"></span><span class="window-sill"></span></span><span class="hotspot-label">Look outside</span></button>
+        <button class="fireplace-hotspot hotspot" data-modal="fireplace" aria-label="Visit the fireplace"><span class="mantel">✦　♡　✦</span><span class="fireplace"><span class="flame">♨</span></span><span class="hotspot-label">Warm your hands</span></button>
+        <button class="tree-hotspot hotspot" data-modal="tree" aria-label="See the Christmas tree"><span class="tree-star">✦</span><span class="tree-shape tree-top"></span><span class="tree-shape tree-mid"></span><span class="tree-shape tree-low"></span><span class="tree-trunk"></span><span class="tree-lights">●　●　●<br>　●　●　●</span><span class="hotspot-label">A very special tree</span></button>
+        <div class="present-row" aria-label="Four surprise presents">
+          <button class="present present-red" data-gift="music" aria-label="Open the music box present"><span>✦</span><i></i></button>
+          <button class="present present-blue" data-gift="globe" aria-label="Open the snow globe present"><span>❄</span><i></i></button>
+          <button class="present present-gold" data-gift="card" aria-label="Open the greeting card present"><span>♡</span><i></i></button>
+          <button class="present present-berry" data-gift="game" aria-label="Open the star game present"><span>★</span><i></i></button>
+        </div>
+        <div class="rug"></div><div class="floor"></div>
+        <div class="room-caption"><span class="tiny-star">✦</span> Four little presents are waiting under the tree <span class="tiny-star">✦</span></div>
+        <div class="window-weather" aria-hidden="true"></div>
+      </div>
+      <footer class="room-footer"><span>Made with love for Yuanyuan</span><span class="footer-sparkle">✦</span><span>Christmas Eve</span></footer>
+    </section>
+  </main>
+
+  <dialog id="surprise" class="surprise-dialog" aria-labelledby="surprise-title">
+    <button class="close-dialog" aria-label="Close surprise">×</button>
+    <div class="modal-content" id="modal-content"></div>
+  </dialog>
+  <audio id="music" preload="none" loop></audio>
+  <script src="app.js"></script>
+</body>
+</html>
